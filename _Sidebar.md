@@ -1,3 +1,1 @@
-+ [Tellus-HTML](https://alinneagu2004.github.io/Tellus-HTML/)
-+ [Twitter](https://twitter.com/AlinNeagu2004/)
-+ [LinkedIn](https://www.linkedin.com/in/alinneagu/)
+> <p><a href="https://alinneagu2004.github.io/Tellus-HTML/">Tellus-HTML</a>&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://www.linkedin.com/in/alinneagu/">LinkedIn</a>&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://twitter.com/AlinNeagu2004/">Twitter</a>&nbsp;&nbsp;&nbsp;&nbsp;<a href="mailto:alinneagu10@gmail.com?">Mail</a></p>
