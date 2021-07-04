@@ -11,6 +11,7 @@
 + Basic codes of HTML
 + Code with accessibility
 + Conventions & Best Practices
++ Responsive
 + Forms & Validations
 + Semantic Elements
 + Search engine optimization
@@ -18,3 +19,4 @@
 ---
 
 <p align="center"><em>2021 &copy; Tellus, Alin Neagu</em></p>
+
